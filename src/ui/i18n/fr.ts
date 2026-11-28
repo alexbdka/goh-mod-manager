@@ -413,7 +413,7 @@ Déjà actif dans l&apos;ordre de chargement.</translation>
     <message>
         <location filename="../widgets/main_tool_bar.py" line="64"/>
         <source>Launch Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Lancer l&apos;éditeur</translation>
     </message>
 </context>
 <context>
@@ -987,17 +987,17 @@ Vous pouvez désormais le coller pour le partager avec vos amis.</translation>
     <message>
         <location filename="../controllers/app_actions_controller.py" line="78"/>
         <source>Launching Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>Lancement de l&apos;éditeur en cours</translation>
     </message>
     <message>
         <location filename="../controllers/app_actions_controller.py" line="79"/>
         <source>Launching editor...</source>
-        <translation type="unfinished"></translation>
+        <translation>Lancement de l&apos;éditeur en cours...</translation>
     </message>
     <message>
         <location filename="../controllers/app_actions_controller.py" line="84"/>
         <source>Failed to launch the editor.</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible de lancer l&apos;éditeur.</translation>
     </message>
     <message>
         <location filename="../controllers/app_actions_controller.py" line="95"/>
